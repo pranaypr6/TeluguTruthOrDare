@@ -1,0 +1,80 @@
+@font-face{font-family:"Tilt Neon";src:url(fonts/tilt-neon.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Baloo Tammudu 2";src:url(fonts/baloo-tammudu-2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Anek Telugu";src:url(fonts/anek-telugu.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--wall:#120a1f;--pool:#2a1446;--box:#190e2b;--note:#231539;--ink:#f3eaff;--muted:#b9a9d8;--off:#4a3a66;
+--truth:#bfe6ff;--truth-g:#39b8ff;--truth-f:#1f8fff;--dare:#ffe0c2;--dare-g:#ff9a3d;--dare-f:#ff6a00;--likely:#e0d2ff;--likely-g:#a070ff;--never:#c9ffdd;--never-g:#2fe07a;--pink:#ffd6f5;--pink-g:#ff5ad1;--pink-f:#ff2fc0;--hi-g:#a99cf0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--wall)}
+body{margin:0;color:var(--ink);font:400 18px/1.62 "Anek Telugu",system-ui,"Noto Sans Telugu",sans-serif;
+background:radial-gradient(ellipse 120% 560px at 50% 0,var(--pool),transparent 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='52'%3E%3Cpath d='M0 .5h84M0 26.5h84M.5 0v26M42.5 26v26' stroke='%23000' stroke-opacity='.22' fill='none'/%3E%3C/svg%3E"),var(--wall)}
+.in{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Tilt Neon","Baloo Tammudu 2",system-ui,sans-serif;font-weight:400;margin:0;text-wrap:balance}
+:lang(te) h1,:lang(te) h2,:lang(te) h3,[lang=te]{font-weight:600}
+p{margin:0 0 .85em}
+a{color:var(--pink)}
+a:focus-visible{outline:2px solid var(--pink);outline-offset:4px;border-radius:4px}
+
+.wall{text-align:center;padding:64px 0 30px}
+.sign{line-height:1.05;font-size:clamp(50px,15.5vw,120px);letter-spacing:.02em}
+:lang(te) .sign{font-size:clamp(46px,13.5vw,108px);line-height:1.35;letter-spacing:0}
+.sign .t,.sign .d{text-transform:uppercase}
+.sign .t{color:var(--truth);text-shadow:0 0 3px #fff,0 0 12px var(--truth-g),0 0 30px var(--truth-g),0 0 60px var(--truth-f)}
+.sign .d{color:var(--dare);text-shadow:0 0 3px #fff,0 0 12px var(--dare-g),0 0 30px var(--dare-g),0 0 60px var(--dare-f)}
+.sign .o{font-size:.42em;color:var(--likely);text-shadow:0 0 8px var(--likely-g),0 0 20px var(--likely-g);vertical-align:.35em;animation:flick 9s linear infinite}
+@keyframes flick{0%,91%,93.5%,96%,100%{opacity:1}92%,95%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.sign .o{animation:none}}
+.sign .b{display:block;font:500 clamp(18px,4.5vw,25px)/1.4 "Anek Telugu",sans-serif;letter-spacing:0;color:var(--ink);text-shadow:0 0 14px var(--hi-g);margin-top:22px}
+.sub{color:var(--muted);margin:6px 0 26px}
+.play{display:inline-block;font:700 19px/1.25 "Anek Telugu",sans-serif;padding:15px 24px 13px;border-radius:12px;text-decoration:none;background:var(--pink);color:#2b0f2e;box-shadow:0 0 10px var(--pink-g),0 0 34px var(--pink-f)}
+
+section{padding:26px 0}
+.lead{font-size:20px}
+h2{font-size:clamp(32px,7.6vw,46px);line-height:1.2;color:var(--ink);text-shadow:0 0 10px var(--hi-g),0 0 26px var(--hi-g);margin-bottom:22px}
+:lang(te) h2{line-height:1.5}
+h3{font-size:23px;line-height:1.35;margin-bottom:4px}
+.steps,.signs{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.steps li,.signs li,.cards li{--c:var(--truth);--g:var(--truth-g);background:var(--box);border:2px solid var(--c);border-radius:16px;padding:16px 18px 6px;
+box-shadow:0 0 8px var(--g),0 0 24px color-mix(in srgb,var(--g) 55%,transparent),inset 0 0 10px color-mix(in srgb,var(--g) 35%,transparent)}
+.dare,.cards.dare li{--c:var(--dare)!important;--g:var(--dare-g)!important}
+.likely{--c:var(--likely)!important;--g:var(--likely-g)!important}
+.never{--c:var(--never)!important;--g:var(--never-g)!important}
+.red{--c:var(--pink)!important;--g:var(--pink-g)!important}
+.steps h3,.signs h3{color:var(--c);text-shadow:0 0 10px var(--g)}
+.steps li{position:relative;padding-left:66px}
+.steps .n{position:absolute;left:18px;top:8px;font:400 44px/1.2 "Tilt Neon",sans-serif;color:var(--c);text-shadow:0 0 10px var(--g),0 0 24px var(--g)}
+.more{margin:22px 0 0}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:4px 20px 16px;scroll-snap-type:x proximity}
+.shots img{flex:none;width:236px;height:auto;border-radius:14px;border:1px solid var(--off);scroll-snap-align:center}
+.qa{border-top:1px solid var(--off);padding:16px 0 4px}
+.qa h3{font:600 20px/1.4 "Anek Telugu",sans-serif;color:var(--ink)}
+.qa p{color:var(--muted)}
+.get{text-align:center;margin:28px 0 6px}
+footer{text-align:center;color:var(--muted);padding:22px 20px 44px;font-size:16px;border-top:1px solid var(--off);margin-top:20px}
+footer p{margin:.3em 0}
+.small{font-size:15px}
+
+.bar{padding:16px 0 4px}
+.bar a{text-decoration:none}
+.bar .sign{font:400 30px/1.2 "Tilt Neon",sans-serif}
+main.text{padding:10px 0 30px;max-width:none}
+main.text:not(:has(.in)){max-width:880px;margin:0 auto;padding:10px 20px 30px}
+.top a{font:400 22px "Tilt Neon",sans-serif;text-decoration:none;color:var(--truth);text-shadow:0 0 10px var(--truth-g)}
+.text h1{font-size:clamp(34px,8.4vw,54px);line-height:1.18;color:var(--ink);text-shadow:0 0 10px var(--hi-g),0 0 28px var(--hi-g);margin:.3em 0 .6em}
+.text h2{font-size:clamp(26px,6.4vw,36px);margin:1.7em 0 .6em}
+.text .plain,.text main ul{padding-inline-start:1.3em;margin:.3em 0 1em}
+.text ul{padding-inline-start:1.3em}
+.text li{margin:.45em 0}
+.text .qa h3{margin:0 0 4px}
+code{font-size:.9em;background:var(--note);padding:1px 6px;border-radius:6px;overflow-wrap:anywhere}
+.cards{list-style:none;margin:0;padding:0!important;display:grid;gap:16px}
+.cards li{position:relative;margin:0;padding:14px 16px 4px 54px}
+.cards .n{position:absolute;left:14px;top:10px;font:400 26px/1.3 "Tilt Neon",sans-serif;color:var(--c);text-shadow:0 0 10px var(--g)}
+.cards p[lang=te]{font-size:21px;line-height:1.5;color:#fff;margin-bottom:.3em;font-weight:500}
+.cards .en{color:var(--muted);font-size:16.5px}
+.secs{display:inline-block;margin-left:8px;padding:0 8px;border:1px solid var(--c);border-radius:999px;color:var(--c);font-size:14px;white-space:nowrap}
+
+@media (min-width:760px){
+.steps,.signs,.cards{grid-template-columns:1fr 1fr}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);max-width:880px;margin:0 auto;overflow:visible}
+.shots img{width:100%}
+}

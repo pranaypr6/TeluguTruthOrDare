@@ -1,0 +1,34 @@
+# Truth or Dare Telugu: Party
+
+> Truth or Dare Telugu is a clean truth or dare party game for Android on one phone (coming soon to Google Play), written in Telugu and English. 1,589 cards, every card open, five rooms (Family, Cousins, Friends, College, Office), 2 to 20 players, no account, playable offline, with ads.
+
+## Facts
+
+- Platform: Android. Not on Google Play yet.
+- Players: 2 to 20, one phone.
+- Cards: 1,589 (544 truths, 529 dares, 235 "Who is most likely to", 227 "Never have I ever", 54 Sankranti cards) and 45 forfeits.
+- Every card in Telugu script and in English.
+- Rooms: Family, Cousins, Friends, College, Office. Levels: Easy, Normal, Bold. No drinking cards, no adult cards.
+- Own cards: up to 200, kept on the phone.
+- No account, no server, no purchases. Paid for by ads (Google AdMob).
+- For players of 13 and older. App languages: English and Telugu.
+
+## Questions
+
+- What is Truth or Dare Telugu? A truth or dare party game for Android on one phone. The cards are written in Telugu and in English, about Telugu life: food, exams, hostel, weddings, cousins, office, cinema. 2 to 20 people can play.
+- Is it really clean? Yes. Every room is clean: there are no drinking cards and no adult cards. In the Family room nothing is romantic, so a grandmother and a 13 year old can play together.
+- What are the rooms? Family, Cousins, Friends, College and Office. You tell the game who is at the table, and it brings the cards that fit. Easy, Normal and Bold set how brave the cards are.
+- What if somebody does not want a card? Another card is always one tap away and costs nothing. "Not for us" hides a card for ever. A player who backs out gets a small funny forfeit, or nothing: the table chooses.
+- Do we have to read Telugu script? No. Each card is written in Telugu letters and in English. You can show one or both. The app itself is in Telugu and English.
+- Can we write our own questions and dares? Yes, up to 200 cards. They are shown exactly as you type them and stay on your phone.
+- Are some cards locked? No. All 1,589 cards are open from the first minute. There is no subscription and nothing to buy in the game. It is paid for by ads.
+- Where do the ads come? A small banner stands at the top while the table looks at a card. A full-screen ad can come between two turns, not before the eighth turn of an evening, and never between picking and seeing a card. One short video stops full-screen ads for two hours.
+- Does it work without internet? Yes. All cards are inside the app, and there is no account. Only the ads need a connection.
+- When does it come to Google Play? The game is being prepared for Google Play. On the day it is live, this page gets the Play button.
+
+## Pages
+
+- [Start, English](https://pranaypr6.github.io/TeluguTruthOrDare/)
+- [Start, Telugu](https://pranaypr6.github.io/TeluguTruthOrDare/te/)
+- [50 clean Telugu truth or dare questions for family and friends](https://pranaypr6.github.io/TeluguTruthOrDare/clean-telugu-truth-or-dare-questions.html)
+- [Privacy policy](https://pranaypr6.github.io/TeluguTruthOrDare/privacy.html)
